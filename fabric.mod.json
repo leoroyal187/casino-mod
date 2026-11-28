@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "casinomod",
+  "version": "${version}",
+  "name": "Casino Mod",
+  "description": "Client-seitige Glücksspiel-Mod: Würfel, Blackjack, Papier-Schere-Stein, Roulette, 50/50 und Statistik.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.casinomod.CasinoMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
